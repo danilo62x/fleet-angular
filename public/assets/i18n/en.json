@@ -1,0 +1,907 @@
+{
+  "brand": "Rodagem",
+
+  "common": {
+    "all": "All",
+    "cancel": "Cancel",
+    "clearFilters": "Clear filters",
+    "delete": "Delete",
+    "edit": "Edit",
+    "error": "We could not finish that. Check the fields and try again.",
+    "guest": "Guest",
+    "next": "Next",
+    "noResults": "No results",
+    "previous": "Previous",
+    "save": "Save",
+    "search": "Search",
+    "status": "Status",
+    "theme": "Theme",
+    "viewAll": "View all"
+  },
+
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "fleet": "The fleet",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "login": "Sign in",
+    "dashboard": "Operations",
+    "demo": "See the demo"
+  },
+
+  "appNav": {
+    "operationSection": "Operations",
+    "upkeepSection": "Upkeep",
+    "settingsSection": "Settings",
+    "dashboard": "Overview",
+    "vehicles": "Vehicles",
+    "drivers": "Drivers",
+    "trips": "Trips",
+    "maintenance": "Maintenance",
+    "fuel": "Fuel",
+    "settings": "Settings",
+    "logout": "Sign out",
+    "collapse": "Collapse menu",
+    "toggleSidebar": "Open or close the menu",
+    "notifications": "Pending items",
+    "viewSite": "View the site",
+    "alertTitle": "Pending panel",
+    "alertCount_one": "{{count}} item needs attention",
+    "alertCount_other": "{{count}} items need attention",
+    "openAlerts": "Open the panel"
+  },
+
+  "periods": {
+    "mes": "This month",
+    "30d": "Last 30 days",
+    "90d": "Last 90 days",
+    "ano": "This year"
+  },
+
+  "metrics": {
+    "consumption": "Fuel economy",
+    "costPerKm": "Cost per km",
+    "maintenance": "Maintenance",
+    "fuel": "Fuel",
+    "fines": "Fines",
+    "total": "Total",
+    "km": "Distance driven"
+  },
+
+  "kinds": {
+    "leve": {
+      "name": "Car",
+      "desc": "Passenger cars for staff travel, client visits and back-office support.",
+      "specs": {
+        "a": "High fuel economy and low cost per km — the vehicle that dilutes expense the most.",
+        "b": "Scheduled service every 10,000 km, with a date-based plan as backup.",
+        "c": "A category B licence is enough; the driver link stays exclusive all the same."
+      }
+    },
+    "utilitario": {
+      "name": "Van and pickup",
+      "desc": "Vans, panel vans and pickups for city delivery, part loads and field service.",
+      "specs": {
+        "a": "Bigger tank and city routes: fuel economy drops well below a car's.",
+        "b": "Scheduled service every 15,000 km, almost always triggered by distance.",
+        "c": "The departure checklist with extinguisher and papers is what roadside checks ask for."
+      }
+    },
+    "caminhao": {
+      "name": "Truck",
+      "desc": "Highway freight, with long trips and tight control over diesel.",
+      "specs": {
+        "a": "Every tenth of a km/l counts: fuel dominates the cost per km.",
+        "b": "Scheduled service every 20,000 km, with the tachograph in the plan.",
+        "c": "Category E licence for articulated rigs; licence points are watched closely."
+      }
+    },
+    "onibus": {
+      "name": "Bus",
+      "desc": "Charter and staff transport, with planned trips and a known headcount.",
+      "specs": {
+        "a": "High daily mileage: the date threshold usually arrives before the distance one.",
+        "b": "Scheduled service every 20,000 km, with an eye on the air conditioning.",
+        "c": "Category D licence and an arrival checklist covering cleaning and damage."
+      }
+    }
+  },
+
+  "states": {
+    "ativo": "Active",
+    "manutencao": "In the shop",
+    "parado": "Idle",
+    "vendido": "Sold"
+  },
+
+  "orderStatuses": {
+    "aberta": "Open",
+    "em-execucao": "In progress",
+    "concluida": "Done"
+  },
+
+  "maintenanceKinds": {
+    "preventiva": "Scheduled",
+    "corretiva": "Repair"
+  },
+
+  "fineStatuses": {
+    "aberta": "Unpaid",
+    "paga": "Paid",
+    "recorrida": "Under appeal",
+    "vencida": "Overdue"
+  },
+
+  "tripStatuses": {
+    "em-curso": "On the road",
+    "concluida": "Closed"
+  },
+
+  "severities": {
+    "vencido": "Overdue",
+    "critico": "Critical",
+    "atencao": "Heads-up"
+  },
+
+  "licenseKinds": {
+    "A": "Category A",
+    "B": "Category B",
+    "C": "Category C",
+    "D": "Category D",
+    "E": "Category E"
+  },
+
+  "maintenanceItems": {
+    "troca-oleo": "Oil and filter change",
+    "revisao-programada": "Scheduled service",
+    "alinhamento-balanceamento": "Alignment and balancing",
+    "rodizio-pneus": "Tyre rotation",
+    "tacografo": "Tachograph calibration",
+    "correia-dentada": "Timing belt",
+    "pastilhas-freio": "Brake pads",
+    "embreagem": "Clutch",
+    "suspensao": "Suspension",
+    "ar-condicionado": "Air conditioning",
+    "eletrica": "Electrical system",
+    "funilaria": "Bodywork and paint",
+    "bateria": "Battery",
+    "radiador": "Radiator",
+    "escapamento": "Exhaust"
+  },
+
+  "checklistItems": {
+    "pneus": "Tyres and spare",
+    "oleo": "Oil level",
+    "agua": "Coolant",
+    "luzes": "Headlights and lamps",
+    "freios": "Brakes",
+    "documentos": "Vehicle papers",
+    "extintor": "Extinguisher and warning triangle",
+    "avarias": "Bodywork damage",
+    "carga": "Load checked",
+    "combustivel": "Fuel level",
+    "limpeza": "Interior cleaning"
+  },
+
+  "cargo": {
+    "bebidas": "Beverages",
+    "alimentos": "Food",
+    "pecas": "Auto parts",
+    "construcao": "Building materials",
+    "eletronicos": "Electronics",
+    "graos": "Grain",
+    "moveis": "Furniture",
+    "passageiros": "Passengers",
+    "equipe": "Own staff",
+    "vazio": "Empty"
+  },
+
+  "fineTypes": {
+    "velocidade-20": "Speeding up to 20% over the limit",
+    "velocidade-50": "Speeding 20% to 50% over the limit",
+    "sinal-vermelho": "Running a red light",
+    "estacionamento": "Parking where it is not allowed",
+    "celular": "Using a phone while driving",
+    "cinto": "Driving without a seat belt",
+    "excesso-peso": "Axle weight over the limit",
+    "faixa-pedestre": "Stopping on the pedestrian crossing",
+    "ultrapassagem": "Overtaking where it is not allowed"
+  },
+
+  "validation": {
+    "required": "This field is required",
+    "email": "Enter a valid e-mail address",
+    "min_one": "Write at least {{count}} character",
+    "min_other": "Write at least {{count}} characters",
+    "accept": "You need to accept this to continue"
+  },
+
+  "cookie": {
+    "title": "This site uses cookies",
+    "desc": "We keep your theme and language choice for the next visit.",
+    "policy": "Privacy policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+
+  "landing": {
+    "footer": {
+      "tagline": "Fleet management for people who need to know what every kilometre costs.",
+      "rights": "All rights reserved.",
+      "privacy": "Privacy"
+    }
+  },
+
+  "home": {
+    "hero": {
+      "badge": "Cost per km calculated, not guessed",
+      "title": "The whole fleet on one screen",
+      "subtitle": "Vehicles, drivers, trips, maintenance, fuel and fines in the same place. Fuel economy and cost per km come out of the entries — nobody types a finished number.",
+      "demo": "Enter the demo",
+      "plans": "See pricing",
+      "noInstall": "Nothing to install",
+      "lgpd": "Your operation data stays yours",
+      "consumptionHint": "Fleet average, measured between full-tank fill-ups."
+    },
+    "numbers": {
+      "vehicles": "Vehicles in the fleet",
+      "drivers": "Active drivers",
+      "trips": "Trips recorded",
+      "km": "Combined odometer"
+    },
+    "controls": {
+      "eyebrow": "What goes in",
+      "title": "Everything the crew already writes down, in one place",
+      "subtitle": "Every entry feeds an indicator. Nothing is typed twice.",
+      "vehicles": {
+        "title": "Vehicles",
+        "desc": "Plate, model, odometer, insurance and registration, with the status always in sight."
+      },
+      "drivers": {
+        "title": "Drivers",
+        "desc": "Licence, category, expiry and points added up from fines that are not under appeal."
+      },
+      "trips": {
+        "title": "Trips",
+        "desc": "Origin, destination, distance driven and the departure and arrival checklists."
+      },
+      "maintenance": {
+        "title": "Maintenance",
+        "desc": "Open orders, history and the scheduled plan by distance and by date."
+      },
+      "fuel": {
+        "title": "Fuel",
+        "desc": "Litres, amount, station and odometer. Fuel economy comes from the maths, not from typing."
+      },
+      "fines": {
+        "title": "Fines",
+        "desc": "Offence, amount, due date and the points that land on the driver's licence."
+      }
+    },
+    "kinds": {
+      "eyebrow": "Vehicle types",
+      "title": "Cars, vans, trucks and buses",
+      "all": "See the fleet",
+      "count_one": "{{count}} vehicle in the demo",
+      "count_other": "{{count}} vehicles in the demo"
+    },
+    "steps": {
+      "eyebrow": "How it works",
+      "title": "Four steps and the fleet starts explaining itself",
+      "register": {
+        "title": "Register",
+        "desc": "Vehicles and drivers, with papers and expiry dates. The link between the two is exclusive."
+      },
+      "record": {
+        "title": "Record the day",
+        "desc": "Fill-ups, trips and work orders. The odometer never runs backwards."
+      },
+      "watch": {
+        "title": "Watch the alerts",
+        "desc": "Service due, licence, insurance and registration in one panel, sorted by urgency."
+      },
+      "decide": {
+        "title": "Decide with numbers",
+        "desc": "Fuel economy per vehicle and cost per km per period, always from the same formula."
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Who uses it",
+      "title": "Three operations, the same problem solved",
+      "transportadora": {
+        "text": "We found two trucks running the same route almost a real apart per kilometre. The conversation with the workshop changed that same day.",
+        "role": "Highway carrier, 38 vehicles"
+      },
+      "distribuidora": {
+        "text": "The distance-based service alert put an end to services done too late. The van that drove the most was exactly the one falling behind.",
+        "role": "Regional distributor, 22 vehicles"
+      },
+      "fretamento": {
+        "text": "The arrival checklist blocked the trip from closing while an item was missing. Within two weeks damage started showing up the same day.",
+        "role": "Passenger charter, 12 buses"
+      }
+    },
+    "plans": {
+      "eyebrow": "Plans",
+      "title": "Priced by number of vehicles",
+      "subtitle": "No charge per user. The fleet grows, the plan follows."
+    },
+    "cta": {
+      "title": "See it with a real fleet's data",
+      "subtitle": "The demo already ships with vehicles, trips, fill-ups and fines for you to play with.",
+      "enter": "Enter the demo",
+      "talk": "Talk to the team"
+    }
+  },
+
+  "features": {
+    "eyebrow": "Features",
+    "title": "What this system does differently",
+    "subtitle": "Four things that separate fleet control from a good-looking spreadsheet.",
+    "cta": "See the plans",
+    "preventive": {
+      "title": "Scheduled service by distance and by date",
+      "desc": "A service falls due in two ways, and both are tracked at once. The alert says which one fired.",
+      "points": {
+        "km": "Compares the next service reading with the vehicle's current odometer.",
+        "date": "Compares the next date with today, for the vehicle that barely moves.",
+        "alert": "The notice shows how much is left — or how far past it is — on the condition that fired."
+      },
+      "note": "The lead time is yours: distance and days live in the settings."
+    },
+    "costPerKm": {
+      "title": "Cost per km that adds up",
+      "desc": "Maintenance, fuel and fines for the period divided by the distance driven. The indicator and the chart read the same function.",
+      "points": {
+        "formula": "Distance comes from the odometer readings in the period, not from an estimate.",
+        "category": "The chart splits maintenance, fuel and fines month by month.",
+        "compare": "You can look at the whole fleet or a single vehicle over the same period."
+      },
+      "note": "A fine under appeal stays out of the maths until the ruling comes in."
+    },
+    "checklist": {
+      "title": "Departure and arrival checklists",
+      "desc": "The check happens at both ends of the trip, and the arrival one is what unlocks closing it.",
+      "points": {
+        "out": "On departure: tyres, oil, lamps, brakes, papers and extinguisher.",
+        "in": "On arrival: damage, load, fuel level and cleaning.",
+        "block": "Without a complete arrival checklist, the trip does not close."
+      },
+      "note": "The arrival odometer is checked too: it cannot be lower than the current one."
+    },
+    "fines": {
+      "title": "Fines that turn into licence points",
+      "desc": "Every offence carries its own points. The sum of those not under appeal is the driver's score.",
+      "points": {
+        "points": "The score is always calculated, never a typed field.",
+        "limit": "Above 20 points the driver is flagged in the list.",
+        "status": "A fine under appeal scores no points while the appeal runs."
+      },
+      "note": "The fine also lands in the cost per km for that vehicle and period."
+    },
+    "extras": {
+      "title": "And more",
+      "consumption": {
+        "title": "Fuel economy calculated",
+        "desc": "Distance between two full tanks divided by the litres. A partial fill-up carries over."
+      },
+      "odometer": {
+        "title": "Odometer protected",
+        "desc": "An entry below the current reading is refused, with a message saying what is wrong."
+      },
+      "documents": {
+        "title": "Papers on the radar",
+        "desc": "Licence, insurance and registration in one panel, sorted by urgency."
+      },
+      "assign": {
+        "title": "Exclusive link",
+        "desc": "One driver per vehicle and one vehicle per driver, with no dangling link."
+      },
+      "multiLanguage": {
+        "title": "Three languages",
+        "desc": "Portuguese, English and Spanish, with dates, numbers and currency in each format."
+      },
+      "darkMode": {
+        "title": "Light and dark theme",
+        "desc": "Every screen in both themes, with the choice kept in the browser."
+      }
+    }
+  },
+
+  "fleetPage": {
+    "eyebrow": "The fleet",
+    "title": "Four vehicle types, four ways to keep control",
+    "subtitle": "Each type has its own fuel economy, service interval and licence requirement. The system treats each one accordingly.",
+    "inDemo_one": "{{count}} in the demo",
+    "inDemo_other": "{{count}} in the demo",
+    "tank": "Tank",
+    "serviceEvery": "Service every",
+    "fuelType": "Fuel",
+    "diesel": "Diesel",
+    "gasoline": "Petrol",
+    "notes": {
+      "mixed": {
+        "title": "A mixed fleet without workarounds",
+        "desc": "Comparing a truck's km/l with a car's says nothing. Average fuel economy is shown per type, not only as one number."
+      },
+      "documents": {
+        "title": "Papers belong to the vehicle, the licence to the driver",
+        "desc": "Insurance and registration expire per vehicle; the licence expires per person. All three show up in the same pending panel."
+      },
+      "scale": {
+        "title": "Grows with the operation",
+        "desc": "The demo runs on 22 vehicles and 16 drivers. The structure is the same for a much larger fleet."
+      }
+    },
+    "ctaTitle": "Does your fleet look like any of these?",
+    "ctaDesc": "Enter the demo and see it with data already loaded, or talk to the team about your case."
+  },
+
+  "plans": {
+    "partida": { "name": "Starter", "desc": "For anyone leaving the spreadsheet behind." },
+    "estrada": { "name": "Highway", "desc": "For the fleet that already lives on the road." },
+    "frota": { "name": "Fleet", "desc": "For a large operation, with integration." }
+  },
+
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "One plan per fleet size",
+    "subtitle": "Every plan includes unlimited users, three languages and the installable app.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "yearlyHint": "On the yearly plan you pay for ten months and use twelve.",
+    "popular": "Most chosen",
+    "perMonth": "per month",
+    "perYear": "per year",
+    "upTo_one": "Up to {{count}} vehicle",
+    "upTo_other": "Up to {{count}} vehicles",
+    "choose": "Choose plan",
+    "compareTitle": "What each plan includes",
+    "feature": "Feature",
+    "faqTitle": "Frequently asked questions",
+    "features": {
+      "vehicles": "Vehicle and document records",
+      "drivers": "Drivers, licences and points",
+      "fuel": "Fill-ups with calculated fuel economy",
+      "alerts": "Expiry alerts by distance and by date",
+      "maintenance": "Work orders and the scheduled plan",
+      "costPerKm": "Cost per km and the chart by category",
+      "checklist": "Departure and arrival checklists",
+      "api": "API integration",
+      "support": "Dedicated support with booked hours"
+    },
+    "faq": {
+      "change": {
+        "q": "Can I switch plans later?",
+        "a": "Any time. The difference is settled on the next invoice, with no fee."
+      },
+      "limit": {
+        "q": "What happens if I go over the vehicle count?",
+        "a": "Nothing locks up. We flag it on the panel and leave the plan change ready for you to accept whenever you want."
+      },
+      "data": {
+        "q": "Is the data mine?",
+        "a": "It is. A full export is available at all times, in an open format."
+      },
+      "trial": {
+        "q": "Is there a trial?",
+        "a": "The demo is open and already comes with a whole fleet filled in. To test with your own data, it is 14 days with no card."
+      },
+      "cancel": {
+        "q": "How do I cancel?",
+        "a": "From the panel itself, no phone call. Access runs until the end of the period you already paid for."
+      },
+      "invoice": {
+        "q": "Do you issue an invoice?",
+        "a": "Yes, a service invoice for the registered company, sent along with the bill."
+      }
+    }
+  },
+
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Tell us what your fleet looks like",
+    "subtitle": "In one line: how many vehicles you run and what gets in the way today. We will come back with a path.",
+    "success": "Message sent. We reply within one business day.",
+    "demoTitle": "Rather look before talking?",
+    "demoDesc": "The demo is open and already comes with vehicles, trips, fill-ups and fines.",
+    "channels": {
+      "email": "E-mail",
+      "phone": "Phone",
+      "address": "Address"
+    },
+    "sizes": {
+      "ate10": "Up to 10 vehicles",
+      "ate40": "11 to 40 vehicles",
+      "ate150": "41 to 150 vehicles",
+      "acima150": "More than 150 vehicles"
+    },
+    "form": {
+      "name": "Your name",
+      "company": "Company",
+      "email": "E-mail",
+      "phone": "Phone",
+      "size": "Fleet size",
+      "sizeHint": "It helps us suggest the right plan.",
+      "sizePlaceholder": "Select",
+      "message": "What you want to solve",
+      "messagePlaceholder": "Today we track fill-ups in a spreadsheet and never know the cost per km.",
+      "accept": "I agree to be contacted about this request",
+      "submit": "Send message"
+    }
+  },
+
+  "auth": {
+    "loginTitle": "Sign in to operations",
+    "loginSubtitle": "Use the demo account or any e-mail to take a look around.",
+    "loginCta": "Sign in",
+    "loggingIn": "Signing in",
+    "loginError": "Enter an e-mail and a password to continue.",
+    "loginSuccess": "Welcome back.",
+    "email": "E-mail",
+    "password": "Password",
+    "remember": "Keep me signed in",
+    "forgot": "Forgot the password",
+    "noAccount": "No account yet?",
+    "registerCta": "Create account",
+    "demoTitle": "Demo account",
+    "demoHint": "Any e-mail and password will get you in too.",
+    "registerTitle": "Create account",
+    "registerSubtitle": "Start with the demo and bring your fleet in later.",
+    "registerSuccess": "Account created. Safe travels.",
+    "name": "Name",
+    "organization": "Company",
+    "terms": "I accept the terms of use",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Sign in"
+  },
+
+  "alerts": {
+    "title": "Fleet pending items",
+    "subtitle": "Service, licence, insurance and registration, flagged {{km}} km or {{days}} days ahead.",
+    "tune": "Adjust the lead time",
+    "count_one": "{{count}} pending item",
+    "count_other": "{{count}} pending items",
+    "empty": "Nothing pending here.",
+    "emptyTitle": "Nothing pending",
+    "emptyDesc": "No service, licence, insurance or registration inside the lead time you configured.",
+    "today": "Due today",
+    "kmLeft_one": "{{count}} km to go",
+    "kmLeft_other": "{{count}} km to go",
+    "kmOverdue_one": "{{count}} km past due",
+    "kmOverdue_other": "{{count}} km past due",
+    "daysLeft_one": "{{count}} day to go",
+    "daysLeft_other": "{{count}} days to go",
+    "daysOverdue_one": "Overdue by {{count}} day",
+    "daysOverdue_other": "Overdue by {{count}} days",
+    "kinds": {
+      "preventiva": "Scheduled service",
+      "preventivaItem": "Scheduled service: {{item}}",
+      "cnh": "Driver licence expiring",
+      "seguro": "Insurance expiring",
+      "licenciamento": "Registration expiring"
+    }
+  },
+
+  "dashboard": {
+    "title": "Overview",
+    "subtitle": "How the fleet stands right now and what the chosen period cost.",
+    "byKind": "Fuel economy by type",
+    "kpi": {
+      "active": "Active vehicles",
+      "activeHint_one": "of {{count}} vehicle on record",
+      "activeHint_other": "of {{count}} vehicles on record",
+      "inShop": "In the shop",
+      "inShopHint": "Sitting at the workshop right now",
+      "costHint": "{{km}} driven in the period",
+      "consumptionHint": "Average between full tanks"
+    },
+    "chart": {
+      "title": "Cost by category",
+      "subtitle": "Maintenance, fuel and fines stacked, with cost per km on top.",
+      "lastMonths_one": "Last {{count}} month",
+      "lastMonths_other": "Last {{count}} months"
+    },
+    "breakdown": {
+      "title": "Cost breakdown"
+    },
+    "fines": {
+      "title": "Unpaid fines",
+      "count_one": "{{count}} fine",
+      "count_other": "{{count}} fines",
+      "empty": "No unpaid fines."
+    }
+  },
+
+  "vehicles": {
+    "title": "Vehicles",
+    "subtitle_one": "{{count}} vehicle in the fleet",
+    "subtitle_other": "{{count}} vehicles in the fleet",
+    "new": "New vehicle",
+    "newHint": "The odometer you enter becomes the vehicle's starting point.",
+    "created": "Vehicle registered.",
+    "searchPlaceholder": "Plate, make or model",
+    "showing_one": "{{count}} vehicle listed",
+    "showing_other": "{{count}} vehicles listed",
+    "emptyTitle": "No vehicle matches this filter",
+    "emptyDesc": "Change the type, the status or clear the search to see the whole fleet.",
+    "notFound": "Vehicle not found",
+    "notFoundDesc": "This address does not match any vehicle in the fleet.",
+    "plate": "Plate",
+    "vehicle": "Vehicle",
+    "brand": "Make",
+    "model": "Model",
+    "year": "Year",
+    "kind": "Type",
+    "state": "Status",
+    "odometer": "Odometer",
+    "tank": "Tank",
+    "acquiredAt": "Acquired",
+    "driver": "Driver",
+    "noDriver": "No driver",
+    "assign": "Assign",
+    "change": "Change",
+    "assignTitle": "Assign a driver",
+    "linked": "{{name}} is now assigned to this vehicle.",
+    "unlinked": "Vehicle left without a driver.",
+    "willRelease": "{{name}} stops being the driver of this vehicle.",
+    "willFreeVehicle": "Vehicle {{plate}} is left without a driver, because {{name}} moves to this one.",
+    "exclusiveHint": "The link is exclusive on both sides: one driver per vehicle and one vehicle per driver.",
+    "view": {
+      "table": "Table view",
+      "grid": "Card view"
+    }
+  },
+
+  "vehicle": {
+    "tabs": {
+      "sheet": "Details",
+      "maintenance": "Maintenance",
+      "fuel": "Fuel",
+      "trips": "Trips",
+      "fines": "Fines"
+    },
+    "documents": "Documents",
+    "insurance": "Insurance",
+    "license": "Registration",
+    "consumptionHint": "Measured between full-tank fill-ups.",
+    "cost90": "Cost over the last 90 days",
+    "costHint": "Based on {{km}} in the period."
+  },
+
+  "drivers": {
+    "title": "Drivers",
+    "subtitle_one": "{{count}} driver on record",
+    "subtitle_other": "{{count}} drivers on record",
+    "new": "New driver",
+    "edit": "Edit driver",
+    "dialogHint": "Points are not typed: they come from the fines.",
+    "created": "Driver registered.",
+    "updated": "Driver updated.",
+    "removed": "Driver removed.",
+    "searchPlaceholder": "Name or licence number",
+    "emptyTitle": "No driver found",
+    "emptyDesc": "Adjust the search or clear the points filter.",
+    "driver": "Driver",
+    "name": "Name",
+    "phone": "Phone",
+    "license": "Licence",
+    "licenseKind": "Category",
+    "licenseUntil": "Licence expiry",
+    "points": "Points",
+    "pointsValue_one": "{{count}} point",
+    "pointsValue_other": "{{count}} points",
+    "pointsOver": "Above {{limit}} points",
+    "pointsHint": "The score is the sum of the points from fines that are not under appeal. Above {{limit}} the driver is flagged.",
+    "onlyCritical": "Only above {{limit}} points",
+    "criticalCount_one": "{{count}} driver flagged",
+    "criticalCount_other": "{{count}} drivers flagged",
+    "vehicle": "Assigned vehicle",
+    "noVehicle": "No vehicle",
+    "active": "Active",
+    "inactive": "Inactive",
+    "activeLabel": "Active driver"
+  },
+
+  "trips": {
+    "title": "Trips",
+    "subtitle": "Departure, arrival and the check at both ends.",
+    "new": "New trip",
+    "start": "Start trip",
+    "created": "Trip started.",
+    "close": "Close",
+    "confirmClose": "Close trip",
+    "closed": "Trip closed.",
+    "searchPlaceholder": "Origin or destination",
+    "emptyTitle": "No trips here",
+    "emptyDesc": "Start a trip to begin tracking the distance driven.",
+    "noVehicleAvailable": "Every active vehicle is already on the road.",
+    "route": "Route",
+    "origin": "Origin",
+    "originPlaceholder": "Departure city",
+    "destination": "Destination",
+    "destinationPlaceholder": "Arrival city",
+    "vehicle": "Vehicle",
+    "driver": "Driver",
+    "cargo": "Load",
+    "km": "Distance",
+    "kmStart": "Departure odometer",
+    "kmEnd": "Arrival odometer",
+    "kmDone": "{{km}} driven on this trip.",
+    "kmStartOnly": "Left at {{km}}. The arrival has not been recorded yet.",
+    "checklists": "Checks",
+    "checklistOut": "Departure checklist",
+    "checklistIn": "Arrival checklist",
+    "checklistProgress": "{{done}} of {{total}}",
+    "checklistBlocks": "A trip only closes with the arrival checklist complete.",
+    "kpi": {
+      "total": "Trips",
+      "running": "On the road",
+      "runningHint": "Waiting for the arrival",
+      "km": "Distance driven"
+    },
+    "errors": {
+      "route": "Enter the origin and the destination.",
+      "kmRequired": "Enter the arrival odometer.",
+      "odometerStart": "The departure odometer cannot be lower than the vehicle's current one ({{current}}). You entered {{given}}.",
+      "odometerEnd": "The arrival odometer cannot be lower than the vehicle's current one ({{current}}). You entered {{given}}.",
+      "checklist": "The arrival checklist is missing: {{items}}.",
+      "checklistShort": "Complete the arrival checklist to close it."
+    }
+  },
+
+  "maintenance": {
+    "title": "Maintenance",
+    "subtitle": "Open orders and the scheduled plan for every vehicle.",
+    "new": "New order",
+    "open": "Open order",
+    "start": "Start",
+    "created": "Order opened.",
+    "complete": "Complete",
+    "confirmComplete": "Complete order",
+    "completed": "Order completed.",
+    "completeHint": "Completing {{item}} books the cost in the period and puts the next service into effect.",
+    "removed": "Order removed.",
+    "searchPlaceholder": "Workshop or plate",
+    "showing_one": "{{count}} order listed",
+    "showing_other": "{{count}} orders listed",
+    "emptyTitle": "No order matches this filter",
+    "emptyDesc": "Change the status or the type to see the full history.",
+    "history": "History",
+    "item": "Service",
+    "kind": "Type",
+    "vehicle": "Vehicle",
+    "workshop": "Workshop",
+    "workshopPlaceholder": "Workshop name",
+    "ownWorkshop": "In-house workshop",
+    "cost": "Cost",
+    "next": "Next service",
+    "nextKm": "Next service (km)",
+    "nextAt": "Next service (date)",
+    "nextAtHint": "Left blank, we use six months from today.",
+    "planTitle": "Service coming due",
+    "planSubtitle": "Every notice says whether it fell due by distance, by date, or by both.",
+    "planEmptyTitle": "No service coming due",
+    "planEmptyDesc": "No vehicle is inside the lead time you configured, in distance or in days.",
+    "planTitleShort": "Scheduled plan",
+    "planItem": "Planned service: {{item}}",
+    "planOk": "Service up to date",
+    "planDue": "Service approaching",
+    "planOverdue": "Service overdue",
+    "planExplainer": "Both conditions apply at once: whichever comes first fires the alert.",
+    "noPlan": "This vehicle has no scheduled plan yet. Complete a scheduled order to set the next service.",
+    "byKm": "By distance",
+    "byDate": "By date",
+    "kpi": {
+      "open": "Open orders",
+      "due": "Services coming due",
+      "dueHint": "Lead time of {{km}} km or {{days}} days",
+      "cost": "Maintenance cost"
+    }
+  },
+
+  "fuel": {
+    "title": "Fuel",
+    "subtitle": "Every entry moves the odometer and feeds fuel economy.",
+    "new": "Record a fill-up",
+    "save": "Record",
+    "created": "Fill-up recorded.",
+    "date": "Date",
+    "vehicle": "Vehicle",
+    "liters": "Litres",
+    "pricePerLiter": "Price per litre",
+    "total": "Total",
+    "spent": "Spent",
+    "station": "Station",
+    "stationPlaceholder": "Station name",
+    "unknownStation": "Station not given",
+    "entries": "Entries",
+    "full": "Full",
+    "partial": "Partial",
+    "fullTank": "Full tank",
+    "fullTankHint": "Only a full tank closes the fuel economy window. A partial one carries over to the next full tank.",
+    "onlyFull": "Full tanks only",
+    "currentOdometer": "Current odometer: {{km}}",
+    "accumulating": "Carrying over",
+    "noBaseline": "No previous full tank",
+    "partialHint": "Partial fill-up: these litres go into the next full tank's window.",
+    "noPreviousFull": "First full tank for this vehicle: there is no window to measure yet.",
+    "window": "{{km}} on {{liters}}",
+    "methodHint": "Fuel economy is the distance between two full tanks divided by the litres in that window. It is never typed.",
+    "methodShort": "Between full tanks",
+    "byKindTitle": "Fuel economy by vehicle type",
+    "byKindSubtitle": "Comparing a truck with a car says nothing — that is why the average comes out separately.",
+    "emptyTitle": "No fill-ups",
+    "emptyDesc": "Record the first fill-up to start measuring fuel economy.",
+    "errors": {
+      "required": "Enter the odometer, the litres and the price per litre.",
+      "odometer": "The odometer does not run backwards: the current one is {{current}} and you entered {{given}}."
+    }
+  },
+
+  "fines": {
+    "infraction": "Offence",
+    "code": "Code",
+    "driver": "Driver",
+    "points": "Points",
+    "amount": "Amount",
+    "emptyTitle": "No fines",
+    "emptyDesc": "This vehicle has no fines on record."
+  },
+
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Profile, company, alert lead time and appearance.",
+    "saved": "Changes saved.",
+    "tabs": {
+      "profile": "Profile",
+      "company": "Company",
+      "alerts": "Alerts",
+      "appearance": "Appearance"
+    },
+    "profile": {
+      "name": "Name",
+      "email": "E-mail",
+      "role": "Role"
+    },
+    "company": {
+      "name": "Legal name",
+      "cnpj": "Tax ID",
+      "phone": "Phone",
+      "email": "E-mail",
+      "address": "Address"
+    },
+    "alerts": {
+      "intro": "These two numbers decide when a pending item shows up on the panel and in the bell.",
+      "km": "Lead time in kilometres",
+      "kmHint": "How many km before the service the alert starts showing.",
+      "days": "Lead time in days",
+      "daysHint": "Applies to the service by date, to the licence, to insurance and to registration.",
+      "preview_one": "With these numbers, {{count}} pending item shows up right now.",
+      "preview_other": "With these numbers, {{count}} pending items show up right now."
+    },
+    "appearance": {
+      "dark": "Dark theme",
+      "darkHint": "The choice is kept in this browser.",
+      "language": "Language",
+      "cookies": "Cookies",
+      "cookiesHint": "Review the choice you made on the site notice.",
+      "reviewCookies": "Review the cookie notice"
+    },
+    "reset": {
+      "title": "Restore the demo data",
+      "desc": "Puts vehicles, drivers, trips, orders, fill-ups and fines back to their original state.",
+      "action": "Restore data",
+      "done": "Demo data restored."
+    }
+  },
+
+  "notFound": {
+    "title": "We went off route",
+    "desc": "This page does not exist or has moved. Head back to operations or take a look at the fleet.",
+    "back": "Back to operations",
+    "home": "Go to the home page",
+    "fleet": "See the fleet"
+  }
+}

@@ -1,0 +1,907 @@
+{
+  "brand": "Rodagem",
+
+  "common": {
+    "all": "Todos",
+    "cancel": "Cancelar",
+    "clearFilters": "Limpar filtros",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "error": "Não foi possível concluir. Revise os dados e tente de novo.",
+    "guest": "Convidado",
+    "next": "Próxima",
+    "noResults": "Nenhum resultado",
+    "previous": "Anterior",
+    "save": "Salvar",
+    "search": "Buscar",
+    "status": "Situação",
+    "theme": "Tema",
+    "viewAll": "Ver tudo"
+  },
+
+  "nav": {
+    "home": "Início",
+    "features": "Recursos",
+    "fleet": "A frota",
+    "pricing": "Preços",
+    "contact": "Contato",
+    "login": "Entrar",
+    "dashboard": "Operação",
+    "demo": "Ver demonstração"
+  },
+
+  "appNav": {
+    "operationSection": "Operação",
+    "upkeepSection": "Manutenção",
+    "settingsSection": "Ajustes",
+    "dashboard": "Visão geral",
+    "vehicles": "Veículos",
+    "drivers": "Motoristas",
+    "trips": "Viagens",
+    "maintenance": "Manutenção",
+    "fuel": "Abastecimento",
+    "settings": "Configurações",
+    "logout": "Sair",
+    "collapse": "Recolher menu",
+    "toggleSidebar": "Abrir ou fechar o menu",
+    "notifications": "Pendências",
+    "viewSite": "Ver o site",
+    "alertTitle": "Painel de pendências",
+    "alertCount_one": "{{count}} item pedindo atenção",
+    "alertCount_other": "{{count}} itens pedindo atenção",
+    "openAlerts": "Abrir painel"
+  },
+
+  "periods": {
+    "mes": "Mês atual",
+    "30d": "Últimos 30 dias",
+    "90d": "Últimos 90 dias",
+    "ano": "Ano atual"
+  },
+
+  "metrics": {
+    "consumption": "Consumo",
+    "costPerKm": "Custo por km",
+    "maintenance": "Manutenção",
+    "fuel": "Combustível",
+    "fines": "Multas",
+    "total": "Total",
+    "km": "Km rodados"
+  },
+
+  "kinds": {
+    "leve": {
+      "name": "Leve",
+      "desc": "Carros de passeio para deslocamento de equipe, visita a cliente e apoio administrativo.",
+      "specs": {
+        "a": "Consumo alto e custo por km baixo — é o veículo que mais dilui despesa.",
+        "b": "Revisão preventiva a cada 10.000 km, com plano por data como reserva.",
+        "c": "CNH categoria B basta; o vínculo com o motorista continua exclusivo."
+      }
+    },
+    "utilitario": {
+      "name": "Utilitário",
+      "desc": "Vans, furgões e picapes para entrega urbana, carga fracionada e serviço de campo.",
+      "specs": {
+        "a": "Tanque maior e rota urbana: o consumo cai bastante em relação ao leve.",
+        "b": "Revisão preventiva a cada 15.000 km, quase sempre disparada por km.",
+        "c": "Checklist de saída com extintor e documentos é obrigatório na fiscalização."
+      }
+    },
+    "caminhao": {
+      "name": "Caminhão",
+      "desc": "Transporte de carga em rodovia, com viagem longa e controle fino de diesel.",
+      "specs": {
+        "a": "Cada décimo de km/l pesa: o combustível domina o custo por km.",
+        "b": "Revisão preventiva a cada 20.000 km, com tacógrafo no plano.",
+        "c": "CNH categoria E para conjunto articulado; a pontuação é acompanhada de perto."
+      }
+    },
+    "onibus": {
+      "name": "Ônibus",
+      "desc": "Fretamento e transporte de equipe, com viagem programada e lotação conhecida.",
+      "specs": {
+        "a": "Rodagem alta por dia: o vencimento por data chega antes do de quilometragem.",
+        "b": "Revisão preventiva a cada 20.000 km, com atenção ao ar-condicionado.",
+        "c": "CNH categoria D e checklist de chegada com limpeza e avarias."
+      }
+    }
+  },
+
+  "states": {
+    "ativo": "Ativo",
+    "manutencao": "Em manutenção",
+    "parado": "Parado",
+    "vendido": "Vendido"
+  },
+
+  "orderStatuses": {
+    "aberta": "Aberta",
+    "em-execucao": "Em execução",
+    "concluida": "Concluída"
+  },
+
+  "maintenanceKinds": {
+    "preventiva": "Preventiva",
+    "corretiva": "Corretiva"
+  },
+
+  "fineStatuses": {
+    "aberta": "Em aberto",
+    "paga": "Paga",
+    "recorrida": "Em recurso",
+    "vencida": "Vencida"
+  },
+
+  "tripStatuses": {
+    "em-curso": "Em curso",
+    "concluida": "Concluída"
+  },
+
+  "severities": {
+    "vencido": "Vencido",
+    "critico": "Crítico",
+    "atencao": "Atenção"
+  },
+
+  "licenseKinds": {
+    "A": "Categoria A",
+    "B": "Categoria B",
+    "C": "Categoria C",
+    "D": "Categoria D",
+    "E": "Categoria E"
+  },
+
+  "maintenanceItems": {
+    "troca-oleo": "Troca de óleo e filtros",
+    "revisao-programada": "Revisão programada",
+    "alinhamento-balanceamento": "Alinhamento e balanceamento",
+    "rodizio-pneus": "Rodízio de pneus",
+    "tacografo": "Aferição do tacógrafo",
+    "correia-dentada": "Correia dentada",
+    "pastilhas-freio": "Pastilhas de freio",
+    "embreagem": "Embreagem",
+    "suspensao": "Suspensão",
+    "ar-condicionado": "Ar-condicionado",
+    "eletrica": "Parte elétrica",
+    "funilaria": "Funilaria e pintura",
+    "bateria": "Bateria",
+    "radiador": "Radiador",
+    "escapamento": "Escapamento"
+  },
+
+  "checklistItems": {
+    "pneus": "Pneus e estepe",
+    "oleo": "Nível de óleo",
+    "agua": "Água e arrefecimento",
+    "luzes": "Faróis e lanternas",
+    "freios": "Freios",
+    "documentos": "Documentos do veículo",
+    "extintor": "Extintor e triângulo",
+    "avarias": "Avarias na carroceria",
+    "carga": "Carga conferida",
+    "combustivel": "Nível de combustível",
+    "limpeza": "Limpeza interna"
+  },
+
+  "cargo": {
+    "bebidas": "Bebidas",
+    "alimentos": "Alimentos",
+    "pecas": "Peças e autopeças",
+    "construcao": "Material de construção",
+    "eletronicos": "Eletrônicos",
+    "graos": "Grãos",
+    "moveis": "Móveis",
+    "passageiros": "Passageiros",
+    "equipe": "Equipe própria",
+    "vazio": "Vazio"
+  },
+
+  "fineTypes": {
+    "velocidade-20": "Velocidade acima do limite em até 20%",
+    "velocidade-50": "Velocidade acima do limite entre 20% e 50%",
+    "sinal-vermelho": "Avanço de sinal vermelho",
+    "estacionamento": "Estacionar em local proibido",
+    "celular": "Uso de celular ao volante",
+    "cinto": "Circular sem cinto de segurança",
+    "excesso-peso": "Excesso de peso no eixo",
+    "faixa-pedestre": "Parar sobre a faixa de pedestres",
+    "ultrapassagem": "Ultrapassagem em local proibido"
+  },
+
+  "validation": {
+    "required": "Campo obrigatório",
+    "email": "Informe um e-mail válido",
+    "min_one": "Escreva pelo menos {{count}} caractere",
+    "min_other": "Escreva pelo menos {{count}} caracteres",
+    "accept": "É preciso aceitar para continuar"
+  },
+
+  "cookie": {
+    "title": "Este site usa cookies",
+    "desc": "Guardamos preferências de tema e idioma para a próxima visita.",
+    "policy": "Política de privacidade",
+    "accept": "Aceitar",
+    "decline": "Recusar"
+  },
+
+  "landing": {
+    "footer": {
+      "tagline": "Gestão de frota para quem precisa saber quanto custa cada quilômetro rodado.",
+      "rights": "Todos os direitos reservados.",
+      "privacy": "Privacidade"
+    }
+  },
+
+  "home": {
+    "hero": {
+      "badge": "Custo por km calculado, não estimado",
+      "title": "A frota inteira em um painel só",
+      "subtitle": "Veículos, motoristas, viagens, manutenção, abastecimento e multas no mesmo lugar. O consumo e o custo por km saem dos lançamentos — ninguém digita número pronto.",
+      "demo": "Entrar na demonstração",
+      "plans": "Ver planos",
+      "noInstall": "Sem instalação",
+      "lgpd": "Dados da operação sob seu controle",
+      "consumptionHint": "Média da frota, calculada entre abastecimentos com tanque cheio."
+    },
+    "numbers": {
+      "vehicles": "Veículos na frota",
+      "drivers": "Motoristas ativos",
+      "trips": "Viagens registradas",
+      "km": "Hodômetro somado"
+    },
+    "controls": {
+      "eyebrow": "O que entra no sistema",
+      "title": "Tudo o que a operação já anota, num lugar só",
+      "subtitle": "Cada lançamento alimenta um indicador. Nada é digitado duas vezes.",
+      "vehicles": {
+        "title": "Veículos",
+        "desc": "Placa, modelo, hodômetro, seguro e licenciamento, com a situação sempre visível."
+      },
+      "drivers": {
+        "title": "Motoristas",
+        "desc": "CNH, categoria, vencimento e pontuação somada das multas não recorridas."
+      },
+      "trips": {
+        "title": "Viagens",
+        "desc": "Origem, destino, km rodado e checklist de saída e de chegada."
+      },
+      "maintenance": {
+        "title": "Manutenção",
+        "desc": "Ordens abertas, histórico e plano preventivo por quilometragem e por data."
+      },
+      "fuel": {
+        "title": "Abastecimento",
+        "desc": "Litros, valor, posto e hodômetro. O consumo em km/l vem da conta, não do digitador."
+      },
+      "fines": {
+        "title": "Multas",
+        "desc": "Infração, valor, vencimento e os pontos que caem na CNH do motorista."
+      }
+    },
+    "kinds": {
+      "eyebrow": "Tipos atendidos",
+      "title": "Leve, utilitário, caminhão e ônibus",
+      "all": "Ver a frota",
+      "count_one": "{{count}} veículo na demonstração",
+      "count_other": "{{count}} veículos na demonstração"
+    },
+    "steps": {
+      "eyebrow": "Como funciona",
+      "title": "Quatro passos e a frota começa a se explicar sozinha",
+      "register": {
+        "title": "Cadastre",
+        "desc": "Veículos e motoristas, com documento e vencimento. O vínculo entre os dois é exclusivo."
+      },
+      "record": {
+        "title": "Lance o dia a dia",
+        "desc": "Abastecimento, viagem e ordem de serviço. O hodômetro nunca anda para trás."
+      },
+      "watch": {
+        "title": "Acompanhe os alertas",
+        "desc": "Preventiva vencendo, CNH, seguro e licenciamento num painel único por urgência."
+      },
+      "decide": {
+        "title": "Decida com número",
+        "desc": "Consumo por veículo e custo por km por período, sempre da mesma fórmula."
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Quem usa",
+      "title": "Três operações, o mesmo problema resolvido",
+      "transportadora": {
+        "text": "Descobrimos que dois caminhões faziam a mesma rota com quase um real de diferença por quilômetro. A conversa com a oficina mudou no mesmo dia.",
+        "role": "Transportadora rodoviária, 38 veículos"
+      },
+      "distribuidora": {
+        "text": "O alerta de preventiva por quilometragem acabou com a revisão feita tarde demais. A van que mais rodava era justamente a que mais atrasava.",
+        "role": "Distribuidora regional, 22 veículos"
+      },
+      "fretamento": {
+        "text": "O checklist de chegada travou o fechamento de viagem enquanto faltava item. Em duas semanas as avarias passaram a aparecer no mesmo dia.",
+        "role": "Fretamento de passageiros, 12 ônibus"
+      }
+    },
+    "plans": {
+      "eyebrow": "Planos",
+      "title": "Preço por número de veículos",
+      "subtitle": "Sem cobrança por usuário. A frota cresce, o plano acompanha."
+    },
+    "cta": {
+      "title": "Veja com os dados de uma frota de verdade",
+      "subtitle": "A demonstração já vem com veículos, viagens, abastecimentos e multas para você mexer à vontade.",
+      "enter": "Entrar na demonstração",
+      "talk": "Falar com a equipe"
+    }
+  },
+
+  "features": {
+    "eyebrow": "Recursos",
+    "title": "O que este sistema faz diferente",
+    "subtitle": "Quatro pontos que separam um controle de frota de uma planilha bonita.",
+    "cta": "Ver os planos",
+    "preventive": {
+      "title": "Manutenção preventiva por km e por data",
+      "desc": "A revisão vence de dois jeitos, e os dois são acompanhados ao mesmo tempo. O alerta diz qual deles disparou.",
+      "points": {
+        "km": "Compara o próximo km da revisão com o hodômetro atual do veículo.",
+        "date": "Compara a próxima data com hoje, para o veículo que roda pouco.",
+        "alert": "O aviso mostra quanto falta — ou quanto já passou — na condição que disparou."
+      },
+      "note": "A antecedência do alerta é sua: km e dias ficam nas configurações."
+    },
+    "costPerKm": {
+      "title": "Custo por km que fecha com a soma",
+      "desc": "Manutenção, combustível e multa do período divididos pelo km rodado. O indicador e o gráfico leem a mesma função.",
+      "points": {
+        "formula": "Os km vêm das leituras de hodômetro do período, não de uma estimativa.",
+        "category": "O gráfico separa manutenção, combustível e multa mês a mês.",
+        "compare": "Dá para olhar a frota inteira ou um veículo só, no mesmo período."
+      },
+      "note": "Multa em recurso fica de fora da conta até o julgamento sair."
+    },
+    "checklist": {
+      "title": "Checklist de saída e de chegada",
+      "desc": "A conferência acontece nas duas pontas da viagem, e a de chegada é a que libera o fechamento.",
+      "points": {
+        "out": "Na saída: pneus, óleo, luzes, freios, documentos e extintor.",
+        "in": "Na chegada: avarias, carga, combustível e limpeza.",
+        "block": "Sem o checklist de chegada completo, a viagem não fecha."
+      },
+      "note": "O hodômetro de chegada também é conferido: não pode ser menor que o atual."
+    },
+    "fines": {
+      "title": "Multa que vira pontuação de CNH",
+      "desc": "Cada infração carrega os pontos dela. A soma das não recorridas é a pontuação do motorista.",
+      "points": {
+        "points": "A pontuação é sempre calculada, nunca um campo digitado.",
+        "limit": "Acima de 20 pontos o motorista aparece marcado na listagem.",
+        "status": "Multa em recurso não conta pontos enquanto o recurso corre."
+      },
+      "note": "A multa também entra no custo por km do veículo e do período."
+    },
+    "extras": {
+      "title": "E mais",
+      "consumption": {
+        "title": "Consumo calculado",
+        "desc": "Km entre dois tanques cheios dividido pelos litros. Abastecimento parcial acumula."
+      },
+      "odometer": {
+        "title": "Hodômetro protegido",
+        "desc": "Lançamento com km menor que o atual é recusado, com a mensagem do que está errado."
+      },
+      "documents": {
+        "title": "Documentos no radar",
+        "desc": "CNH, seguro e licenciamento num painel único, ordenado por urgência."
+      },
+      "assign": {
+        "title": "Vínculo exclusivo",
+        "desc": "Um motorista por veículo e um veículo por motorista, sem vínculo pendurado."
+      },
+      "multiLanguage": {
+        "title": "Três idiomas",
+        "desc": "Português, inglês e espanhol, com data, número e moeda no formato de cada um."
+      },
+      "darkMode": {
+        "title": "Tema claro e escuro",
+        "desc": "Todas as telas nos dois temas, com a escolha guardada no navegador."
+      }
+    }
+  },
+
+  "fleetPage": {
+    "eyebrow": "A frota",
+    "title": "Quatro tipos de veículo, quatro jeitos de controlar",
+    "subtitle": "Cada tipo tem consumo, intervalo de revisão e exigência de habilitação diferentes. O sistema trata cada um do seu jeito.",
+    "inDemo_one": "{{count}} na demonstração",
+    "inDemo_other": "{{count}} na demonstração",
+    "tank": "Tanque",
+    "serviceEvery": "Revisão a cada",
+    "fuelType": "Combustível",
+    "diesel": "Diesel",
+    "gasoline": "Gasolina",
+    "notes": {
+      "mixed": {
+        "title": "Frota mista sem gambiarra",
+        "desc": "Comparar o km/l de um caminhão com o de um carro não diz nada. O consumo médio é mostrado por tipo, e não só somado."
+      },
+      "documents": {
+        "title": "Documento é do veículo, CNH é do motorista",
+        "desc": "Seguro e licenciamento vencem por veículo; a CNH vence por pessoa. Os três aparecem no mesmo painel de pendências."
+      },
+      "scale": {
+        "title": "Cresce com a operação",
+        "desc": "A demonstração roda com 22 veículos e 16 motoristas. A estrutura é a mesma para uma frota bem maior."
+      }
+    },
+    "ctaTitle": "Sua frota se parece com alguma dessas?",
+    "ctaDesc": "Entre na demonstração e veja com dados prontos ou fale com a equipe sobre o seu caso."
+  },
+
+  "plans": {
+    "partida": { "name": "Partida", "desc": "Para quem está saindo da planilha." },
+    "estrada": { "name": "Estrada", "desc": "Para a frota que já vive na rodovia." },
+    "frota": { "name": "Frota", "desc": "Para operação grande, com integração." }
+  },
+
+  "pricing": {
+    "eyebrow": "Preços",
+    "title": "Um plano por tamanho de frota",
+    "subtitle": "Todos os planos incluem usuários ilimitados, três idiomas e o app instalável.",
+    "monthly": "Mensal",
+    "yearly": "Anual",
+    "yearlyHint": "No plano anual você paga dez meses e usa doze.",
+    "popular": "Mais escolhido",
+    "perMonth": "por mês",
+    "perYear": "por ano",
+    "upTo_one": "Até {{count}} veículo",
+    "upTo_other": "Até {{count}} veículos",
+    "choose": "Escolher plano",
+    "compareTitle": "O que entra em cada plano",
+    "feature": "Recurso",
+    "faqTitle": "Perguntas frequentes",
+    "features": {
+      "vehicles": "Cadastro de veículos e documentos",
+      "drivers": "Motoristas, CNH e pontuação",
+      "fuel": "Abastecimento com consumo calculado",
+      "alerts": "Alertas de vencimento por km e por data",
+      "maintenance": "Ordens de serviço e plano preventivo",
+      "costPerKm": "Custo por km e gráfico por categoria",
+      "checklist": "Checklist de saída e de chegada",
+      "api": "Integração por API",
+      "support": "Suporte dedicado com hora marcada"
+    },
+    "faq": {
+      "change": {
+        "q": "Posso trocar de plano depois?",
+        "a": "Pode, a qualquer momento. A diferença é ajustada na fatura seguinte, sem taxa."
+      },
+      "limit": {
+        "q": "O que acontece se eu passar do número de veículos?",
+        "a": "Nada trava. Avisamos no painel e a mudança de plano fica disponível para você aceitar quando quiser."
+      },
+      "data": {
+        "q": "Os dados são meus?",
+        "a": "São. A exportação completa fica disponível o tempo todo, em formato aberto."
+      },
+      "trial": {
+        "q": "Existe período de teste?",
+        "a": "A demonstração é aberta e já vem com uma frota inteira preenchida. Para testar com os seus dados, são 14 dias sem cartão."
+      },
+      "cancel": {
+        "q": "Como cancelo?",
+        "a": "Pelo próprio painel, sem ligação. O acesso continua até o fim do período já pago."
+      },
+      "invoice": {
+        "q": "Emitem nota fiscal?",
+        "a": "Sim, nota de serviço para o CNPJ cadastrado, enviada junto com a fatura."
+      }
+    }
+  },
+
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Conte como é a sua frota",
+    "subtitle": "Responda em uma frase quantos veículos você tem e o que mais atrapalha hoje. A gente volta com um caminho.",
+    "success": "Mensagem enviada. Respondemos em um dia útil.",
+    "demoTitle": "Prefere ver antes de falar?",
+    "demoDesc": "A demonstração está aberta e já vem com veículos, viagens, abastecimentos e multas.",
+    "channels": {
+      "email": "E-mail",
+      "phone": "Telefone",
+      "address": "Endereço"
+    },
+    "sizes": {
+      "ate10": "Até 10 veículos",
+      "ate40": "De 11 a 40 veículos",
+      "ate150": "De 41 a 150 veículos",
+      "acima150": "Mais de 150 veículos"
+    },
+    "form": {
+      "name": "Seu nome",
+      "company": "Empresa",
+      "email": "E-mail",
+      "phone": "Telefone",
+      "size": "Tamanho da frota",
+      "sizeHint": "Serve para sugerirmos o plano certo.",
+      "sizePlaceholder": "Selecione",
+      "message": "O que você quer resolver",
+      "messagePlaceholder": "Hoje controlamos abastecimento em planilha e nunca sabemos o custo por km.",
+      "accept": "Aceito ser contatado sobre esta solicitação",
+      "submit": "Enviar mensagem"
+    }
+  },
+
+  "auth": {
+    "loginTitle": "Entrar na operação",
+    "loginSubtitle": "Use a conta de demonstração ou qualquer e-mail para dar uma volta.",
+    "loginCta": "Entrar",
+    "loggingIn": "Entrando",
+    "loginError": "Informe e-mail e senha para continuar.",
+    "loginSuccess": "Bem-vindo de volta.",
+    "email": "E-mail",
+    "password": "Senha",
+    "remember": "Manter conectado",
+    "forgot": "Esqueci a senha",
+    "noAccount": "Ainda não tem conta?",
+    "registerCta": "Criar conta",
+    "demoTitle": "Conta de demonstração",
+    "demoHint": "Qualquer e-mail e senha também entram.",
+    "registerTitle": "Criar conta",
+    "registerSubtitle": "Comece pela demonstração e traga sua frota depois.",
+    "registerSuccess": "Conta criada. Boa viagem.",
+    "name": "Nome",
+    "organization": "Empresa",
+    "terms": "Aceito os termos de uso",
+    "hasAccount": "Já tem conta?",
+    "loginLink": "Entrar"
+  },
+
+  "alerts": {
+    "title": "Pendências da frota",
+    "subtitle": "Preventiva, CNH, seguro e licenciamento, avisados com {{km}} km ou {{days}} dias de antecedência.",
+    "tune": "Ajustar antecedência",
+    "count_one": "{{count}} pendência",
+    "count_other": "{{count}} pendências",
+    "empty": "Nada pendente por aqui.",
+    "emptyTitle": "Nenhuma pendência",
+    "emptyDesc": "Nenhuma revisão, CNH, seguro ou licenciamento dentro da antecedência configurada.",
+    "today": "Vence hoje",
+    "kmLeft_one": "Falta {{count}} km",
+    "kmLeft_other": "Faltam {{count}} km",
+    "kmOverdue_one": "{{count}} km além do previsto",
+    "kmOverdue_other": "{{count}} km além do previsto",
+    "daysLeft_one": "Falta {{count}} dia",
+    "daysLeft_other": "Faltam {{count}} dias",
+    "daysOverdue_one": "Venceu há {{count}} dia",
+    "daysOverdue_other": "Venceu há {{count}} dias",
+    "kinds": {
+      "preventiva": "Revisão preventiva",
+      "preventivaItem": "Revisão preventiva: {{item}}",
+      "cnh": "CNH vencendo",
+      "seguro": "Seguro vencendo",
+      "licenciamento": "Licenciamento vencendo"
+    }
+  },
+
+  "dashboard": {
+    "title": "Visão geral",
+    "subtitle": "O estado da frota agora e o custo do período escolhido.",
+    "byKind": "Consumo por tipo",
+    "kpi": {
+      "active": "Veículos ativos",
+      "activeHint_one": "de {{count}} veículo cadastrado",
+      "activeHint_other": "de {{count}} veículos cadastrados",
+      "inShop": "Em manutenção",
+      "inShopHint": "Parados na oficina agora",
+      "costHint": "{{km}} rodados no período",
+      "consumptionHint": "Média entre tanques cheios"
+    },
+    "chart": {
+      "title": "Custo por categoria",
+      "subtitle": "Manutenção, combustível e multas empilhados, com o custo por km sobreposto.",
+      "lastMonths_one": "Último {{count}} mês",
+      "lastMonths_other": "Últimos {{count}} meses"
+    },
+    "breakdown": {
+      "title": "Composição do custo"
+    },
+    "fines": {
+      "title": "Multas em aberto",
+      "count_one": "{{count}} multa",
+      "count_other": "{{count}} multas",
+      "empty": "Nenhuma multa em aberto."
+    }
+  },
+
+  "vehicles": {
+    "title": "Veículos",
+    "subtitle_one": "{{count}} veículo na frota",
+    "subtitle_other": "{{count}} veículos na frota",
+    "new": "Novo veículo",
+    "newHint": "O hodômetro informado vira o ponto de partida do veículo.",
+    "created": "Veículo cadastrado.",
+    "searchPlaceholder": "Placa, marca ou modelo",
+    "showing_one": "{{count}} veículo listado",
+    "showing_other": "{{count}} veículos listados",
+    "emptyTitle": "Nenhum veículo com esse filtro",
+    "emptyDesc": "Troque o tipo, a situação ou limpe a busca para ver a frota inteira.",
+    "notFound": "Veículo não encontrado",
+    "notFoundDesc": "O endereço não corresponde a nenhum veículo da frota.",
+    "plate": "Placa",
+    "vehicle": "Veículo",
+    "brand": "Marca",
+    "model": "Modelo",
+    "year": "Ano",
+    "kind": "Tipo",
+    "state": "Situação",
+    "odometer": "Hodômetro",
+    "tank": "Tanque",
+    "acquiredAt": "Aquisição",
+    "driver": "Motorista",
+    "noDriver": "Sem motorista",
+    "assign": "Vincular",
+    "change": "Trocar",
+    "assignTitle": "Vincular motorista",
+    "linked": "{{name}} vinculado ao veículo.",
+    "unlinked": "Veículo sem motorista.",
+    "willRelease": "{{name}} deixa de ser o motorista deste veículo.",
+    "willFreeVehicle": "O veículo {{plate}} fica sem motorista, porque {{name}} passa para este.",
+    "exclusiveHint": "O vínculo é exclusivo dos dois lados: um motorista por veículo e um veículo por motorista.",
+    "view": {
+      "table": "Ver em tabela",
+      "grid": "Ver em cartões"
+    }
+  },
+
+  "vehicle": {
+    "tabs": {
+      "sheet": "Ficha",
+      "maintenance": "Manutenção",
+      "fuel": "Abastecimento",
+      "trips": "Viagens",
+      "fines": "Multas"
+    },
+    "documents": "Documentos",
+    "insurance": "Seguro",
+    "license": "Licenciamento",
+    "consumptionHint": "Calculado entre abastecimentos com tanque cheio.",
+    "cost90": "Custo nos últimos 90 dias",
+    "costHint": "Base de cálculo: {{km}} no período."
+  },
+
+  "drivers": {
+    "title": "Motoristas",
+    "subtitle_one": "{{count}} motorista cadastrado",
+    "subtitle_other": "{{count}} motoristas cadastrados",
+    "new": "Novo motorista",
+    "edit": "Editar motorista",
+    "dialogHint": "A pontuação não é digitada: ela vem das multas.",
+    "created": "Motorista cadastrado.",
+    "updated": "Motorista atualizado.",
+    "removed": "Motorista removido.",
+    "searchPlaceholder": "Nome ou número da CNH",
+    "emptyTitle": "Nenhum motorista encontrado",
+    "emptyDesc": "Ajuste a busca ou desmarque o filtro de pontuação.",
+    "driver": "Motorista",
+    "name": "Nome",
+    "phone": "Telefone",
+    "license": "CNH",
+    "licenseKind": "Categoria",
+    "licenseUntil": "Vencimento da CNH",
+    "points": "Pontuação",
+    "pointsValue_one": "{{count}} ponto",
+    "pointsValue_other": "{{count}} pontos",
+    "pointsOver": "Acima de {{limit}} pontos",
+    "pointsHint": "A pontuação é a soma dos pontos das multas não recorridas. Acima de {{limit}} o motorista aparece marcado.",
+    "onlyCritical": "Só acima de {{limit}} pontos",
+    "criticalCount_one": "{{count}} motorista marcado",
+    "criticalCount_other": "{{count}} motoristas marcados",
+    "vehicle": "Veículo vinculado",
+    "noVehicle": "Sem veículo",
+    "active": "Ativo",
+    "inactive": "Inativo",
+    "activeLabel": "Motorista ativo"
+  },
+
+  "trips": {
+    "title": "Viagens",
+    "subtitle": "Saída, chegada e a conferência das duas pontas.",
+    "new": "Nova viagem",
+    "start": "Abrir viagem",
+    "created": "Viagem aberta.",
+    "close": "Fechar",
+    "confirmClose": "Fechar viagem",
+    "closed": "Viagem fechada.",
+    "searchPlaceholder": "Origem ou destino",
+    "emptyTitle": "Nenhuma viagem por aqui",
+    "emptyDesc": "Abra uma viagem para começar a acompanhar o km rodado.",
+    "noVehicleAvailable": "Todos os veículos ativos já estão em viagem.",
+    "route": "Trajeto",
+    "origin": "Origem",
+    "originPlaceholder": "Cidade de saída",
+    "destination": "Destino",
+    "destinationPlaceholder": "Cidade de chegada",
+    "vehicle": "Veículo",
+    "driver": "Motorista",
+    "cargo": "Carga",
+    "km": "Km rodado",
+    "kmStart": "Hodômetro de saída",
+    "kmEnd": "Hodômetro de chegada",
+    "kmDone": "{{km}} rodados nesta viagem.",
+    "kmStartOnly": "Saiu com {{km}}. A chegada ainda não foi lançada.",
+    "checklists": "Conferência",
+    "checklistOut": "Checklist de saída",
+    "checklistIn": "Checklist de chegada",
+    "checklistProgress": "{{done}} de {{total}}",
+    "checklistBlocks": "A viagem só fecha com o checklist de chegada completo.",
+    "kpi": {
+      "total": "Viagens",
+      "running": "Em curso",
+      "runningHint": "Aguardando a chegada",
+      "km": "Km rodados"
+    },
+    "errors": {
+      "route": "Informe a origem e o destino.",
+      "kmRequired": "Informe o hodômetro de chegada.",
+      "odometerStart": "O hodômetro de saída não pode ser menor que o atual do veículo ({{current}}). Você informou {{given}}.",
+      "odometerEnd": "O hodômetro de chegada não pode ser menor que o atual do veículo ({{current}}). Você informou {{given}}.",
+      "checklist": "Faltam itens no checklist de chegada: {{items}}.",
+      "checklistShort": "Complete o checklist de chegada para fechar."
+    }
+  },
+
+  "maintenance": {
+    "title": "Manutenção",
+    "subtitle": "Ordens abertas e o plano preventivo de cada veículo.",
+    "new": "Nova ordem",
+    "open": "Abrir ordem",
+    "start": "Iniciar",
+    "created": "Ordem aberta.",
+    "complete": "Concluir",
+    "confirmComplete": "Concluir ordem",
+    "completed": "Ordem concluída.",
+    "completeHint": "Ao concluir {{item}}, o custo entra no período e a próxima revisão passa a valer.",
+    "removed": "Ordem removida.",
+    "searchPlaceholder": "Oficina ou placa",
+    "showing_one": "{{count}} ordem listada",
+    "showing_other": "{{count}} ordens listadas",
+    "emptyTitle": "Nenhuma ordem com esse filtro",
+    "emptyDesc": "Troque a situação ou o tipo para ver o histórico completo.",
+    "history": "Histórico",
+    "item": "Serviço",
+    "kind": "Tipo",
+    "vehicle": "Veículo",
+    "workshop": "Oficina",
+    "workshopPlaceholder": "Nome da oficina",
+    "ownWorkshop": "Oficina própria",
+    "cost": "Custo",
+    "next": "Próxima revisão",
+    "nextKm": "Próxima revisão (km)",
+    "nextAt": "Próxima revisão (data)",
+    "nextAtHint": "Em branco, usamos seis meses a partir de hoje.",
+    "planTitle": "Preventiva vencendo",
+    "planSubtitle": "Cada aviso diz se venceu por quilometragem, por data, ou pelas duas.",
+    "planEmptyTitle": "Nenhuma preventiva vencendo",
+    "planEmptyDesc": "Nenhum veículo dentro da antecedência configurada em km ou em dias.",
+    "planTitleShort": "Plano preventivo",
+    "planItem": "Serviço previsto: {{item}}",
+    "planOk": "Revisão em dia",
+    "planDue": "Revisão se aproximando",
+    "planOverdue": "Revisão vencida",
+    "planExplainer": "As duas condições valem ao mesmo tempo: o que vencer primeiro dispara o alerta.",
+    "noPlan": "Este veículo ainda não tem plano preventivo. Conclua uma ordem preventiva para definir a próxima revisão.",
+    "byKm": "Por quilometragem",
+    "byDate": "Por data",
+    "kpi": {
+      "open": "Ordens abertas",
+      "due": "Preventivas vencendo",
+      "dueHint": "Antecedência de {{km}} km ou {{days}} dias",
+      "cost": "Custo de manutenção"
+    }
+  },
+
+  "fuel": {
+    "title": "Abastecimento",
+    "subtitle": "Cada lançamento move o hodômetro e alimenta o consumo.",
+    "new": "Lançar abastecimento",
+    "save": "Lançar",
+    "created": "Abastecimento lançado.",
+    "date": "Data",
+    "vehicle": "Veículo",
+    "liters": "Litros",
+    "pricePerLiter": "Preço por litro",
+    "total": "Total",
+    "spent": "Gasto",
+    "station": "Posto",
+    "stationPlaceholder": "Nome do posto",
+    "unknownStation": "Posto não informado",
+    "entries": "Lançamentos",
+    "full": "Cheio",
+    "partial": "Parcial",
+    "fullTank": "Tanque cheio",
+    "fullTankHint": "Só o tanque cheio fecha o cálculo de consumo. O parcial acumula para o próximo cheio.",
+    "onlyFull": "Só tanques cheios",
+    "currentOdometer": "Hodômetro atual: {{km}}",
+    "accumulating": "Acumulando",
+    "noBaseline": "Sem cheio anterior",
+    "partialHint": "Abastecimento parcial: os litros entram na conta do próximo tanque cheio.",
+    "noPreviousFull": "Primeiro tanque cheio do veículo: ainda não há intervalo para calcular.",
+    "window": "{{km}} com {{liters}}",
+    "methodHint": "O consumo é a distância entre dois tanques cheios dividida pelos litros da janela. Nunca é digitado.",
+    "methodShort": "Entre tanques cheios",
+    "byKindTitle": "Consumo por tipo de veículo",
+    "byKindSubtitle": "Comparar caminhão com carro não diz nada — por isso a média sai separada.",
+    "emptyTitle": "Nenhum abastecimento",
+    "emptyDesc": "Lance o primeiro abastecimento para começar a calcular o consumo.",
+    "errors": {
+      "required": "Informe hodômetro, litros e preço por litro.",
+      "odometer": "O hodômetro não anda para trás: o atual é {{current}} e você informou {{given}}."
+    }
+  },
+
+  "fines": {
+    "infraction": "Infração",
+    "code": "Código",
+    "driver": "Motorista",
+    "points": "Pontos",
+    "amount": "Valor",
+    "emptyTitle": "Nenhuma multa",
+    "emptyDesc": "Este veículo não tem multa registrada."
+  },
+
+  "settings": {
+    "title": "Configurações",
+    "subtitle": "Perfil, empresa, antecedência dos alertas e aparência.",
+    "saved": "Alterações salvas.",
+    "tabs": {
+      "profile": "Perfil",
+      "company": "Empresa",
+      "alerts": "Alertas",
+      "appearance": "Aparência"
+    },
+    "profile": {
+      "name": "Nome",
+      "email": "E-mail",
+      "role": "Cargo"
+    },
+    "company": {
+      "name": "Razão social",
+      "cnpj": "CNPJ",
+      "phone": "Telefone",
+      "email": "E-mail",
+      "address": "Endereço"
+    },
+    "alerts": {
+      "intro": "Estes dois números decidem quando uma pendência aparece no painel e no sino.",
+      "km": "Antecedência em quilômetros",
+      "kmHint": "Quantos km antes da revisão o alerta começa a aparecer.",
+      "days": "Antecedência em dias",
+      "daysHint": "Vale para a revisão por data, para a CNH, para o seguro e para o licenciamento.",
+      "preview_one": "Com esses números, {{count}} pendência aparece agora.",
+      "preview_other": "Com esses números, {{count}} pendências aparecem agora."
+    },
+    "appearance": {
+      "dark": "Tema escuro",
+      "darkHint": "A escolha fica guardada neste navegador.",
+      "language": "Idioma",
+      "cookies": "Cookies",
+      "cookiesHint": "Rever a escolha feita no aviso do site.",
+      "reviewCookies": "Rever aviso de cookies"
+    },
+    "reset": {
+      "title": "Restaurar dados da demonstração",
+      "desc": "Volta veículos, motoristas, viagens, ordens, abastecimentos e multas ao estado original.",
+      "action": "Restaurar dados",
+      "done": "Dados da demonstração restaurados."
+    }
+  },
+
+  "notFound": {
+    "title": "Saímos da rota",
+    "desc": "Esta página não existe ou mudou de endereço. Volte para a operação ou dê uma olhada na frota.",
+    "back": "Voltar para a operação",
+    "home": "Ir para o início",
+    "fleet": "Ver a frota"
+  }
+}
