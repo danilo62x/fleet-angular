@@ -6,8 +6,6 @@
 
 Um gestor de frota feito em Angular 19, TypeScript e Tailwind CSS v4, para quem roda com veículo próprio: veículos com documentos e seguro, motoristas com CNH e pontuação, viagens com checklist de saída e chegada, manutenção com plano preventivo por quilometragem e por data, abastecimentos e multas. O consumo é calculado entre tanques cheios — abastecimento parcial não fecha a conta, acumula até o próximo cheio — e o custo por km vem de manutenção, combustível e multas sobre o que foi realmente rodado. O alerta de preventiva diz qual condição disparou, quilometragem ou data, e por quanto. O hodômetro nunca anda para trás: lançamento abaixo da leitura atual é recusado com os dois números na tela. Vinte e dois veículos, dezesseis motoristas e meses de lançamentos vêm como dados de exemplo, persistidos em `localStorage`, sem backend nenhum.
 
-Prévia ao vivo: https://template.dev.br/preview/fleet-angular/
-
 ## Telas incluídas
 
 15 telas, cobrindo o site público e a área autenticada:
@@ -92,11 +90,7 @@ O mesmo sistema existe em cinco tecnologias, com as mesmas telas e a mesma ident
 - Laravel 11 + Blade: https://github.com/danilo62x/fleet-laravel
 - HTML estático: https://github.com/danilo62x/fleet-html
 
-O catálogo completo, de templates grátis e pagos, está em https://template.dev.br
-
-## Apoie este projeto
-
-Este template é gratuito e licenciado sob MIT. Se ele te poupou tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=fleet-angular
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 

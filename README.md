@@ -6,8 +6,6 @@
 
 A fleet manager built with Angular 19, TypeScript and Tailwind CSS v4, for a company that runs its own vehicles: vehicles with documents and insurance, drivers with licence and points, trips with a departure and arrival checklist, maintenance with a preventive plan by mileage and by date, fuel entries and fines. Fuel economy is worked out between full tanks — a partial fill does not close the calculation, it accumulates until the next full one — and cost per kilometre comes from maintenance, fuel and fines over the distance actually driven. The overdue-maintenance alert tells you which condition fired, mileage or date, and by how much. The odometer never goes backwards: an entry below the current reading is refused with the two numbers on screen. Twenty-two vehicles, sixteen drivers and months of entries ship as seed data, persisted to `localStorage`, so nothing needs a backend.
 
-Live preview: https://template.dev.br/preview/fleet-angular/
-
 ## Pages included
 
 15 screens, covering the public site and the authenticated area:
@@ -92,11 +90,7 @@ The same system exists in five stacks, all sharing the screens and the visual id
 - Laravel 11 + Blade: https://github.com/danilo62x/fleet-laravel
 - Static HTML: https://github.com/danilo62x/fleet-html
 
-The full catalog of free and paid templates is at https://template.dev.br
-
-## Support this project
-
-This template is free and MIT licensed. If it saves you time, you can support the work with a donation at https://template.dev.br/doar?template=fleet-angular
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 
